@@ -8,4 +8,4 @@ Machine learning project using SUMO traffic simulation data to analyze and predi
 - Python
 
 ## Goal
-Analyze traffic metrics such as waiting time, speed, and density using basic ML models.
+Analyze traffic metrics such as waiting time, speed, and density using basic ML models
